@@ -1,0 +1,6 @@
+Tamper-detection checklist
+- Hash the folder once and store the manifest somewhere safe.
+- Re-verify after every restore, download, or suspicious event.
+- A CHANGED line means the file's bytes differ from the manifest.
+- A MISSING line means the file is gone.
+- A NEW line means a file appeared that was not in the manifest.
