@@ -1,0 +1,3 @@
+Hello, integrity!
+This is a sample file for file-integrity-hasher.
+If even one byte of it changes, the manifest verification will notice.
